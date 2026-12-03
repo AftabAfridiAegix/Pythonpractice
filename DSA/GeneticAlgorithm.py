@@ -2,7 +2,7 @@
 import random
 patient = "A"
 donors = ["A", "B", "O", "AB", "A", "B", "O", "AB"]
-population = random.choices(donors, k=8)
+population = random.choices(donors, k=100)
 
 def fitness(donor):
     if donor == "A" or donor == "O":
@@ -20,7 +20,7 @@ for generation in range(5):
     print("Selected Donors:", population)
     new_population = population[:2]
 
-    while len(new_population) < 8:
+    while len(new_population) < 100:
         parent1 = random.choice(population[:4])
         parent2 = random.choice(population[:4])
         child = random.choice([parent1, parent2])
